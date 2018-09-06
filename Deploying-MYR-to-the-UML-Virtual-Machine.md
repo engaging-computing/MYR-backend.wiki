@@ -27,6 +27,7 @@ Parts of MYR are currently being hosted on a virtual machine in the UMass Lowell
 -SSH into the MYR server. The IP address is 10.91.77.39.  
 --If you do not currently have your own account, contact Jason for access.  
 -Switch users to the deployment user with `su app`.
+--#For security logging reasons, never login directly with this account.
 --If you do not know the password to this account contact Jason.  
 -Run the command `pm2 ls`. This will list all processes running via the process manager.  
 --There should only be one process called 'npm'. If there is more than one process, stop what you are doing.
