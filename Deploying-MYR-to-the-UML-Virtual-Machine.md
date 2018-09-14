@@ -5,9 +5,11 @@ Parts of MYR are currently being hosted on a virtual machine in the UMass Lowell
 --Note: The student wireless is not on-campus. Only the VPN and certain wired connections can connect to the server via SSH.  
 -SSH into the MYR server. The IP address is 10.91.77.39.  
 --If you do not currently have your own account, contact Jason for access.  
--Switch to the MYR directory with `cd /home/app/MYR/`
--Pull the updates from the repo with `sudo git pull`.  
--Build MYR and move it to the express router with `sudo yarn prod`.  
+-Switch to the MYR directory with `cd /home/app/MYR/`  
+-Switch users to the deployment user with `su app`.  
+--*For security logging reasons, never login directly with this account.*  
+-Pull the updates from the repo with `git pull`.  
+-Build MYR and move it to the express router with `yarn prod`.  
 -Restart the backend with the below directions.
 
 ## MYR Backend Updates:  
@@ -15,8 +17,10 @@ Parts of MYR are currently being hosted on a virtual machine in the UMass Lowell
 --Note: The student wireless is not on-campus. Only the VPN and certain wired connections can connect to the server via SSH.  
 -SSH into the MYR server. The IP address is 10.91.77.39.  
 --If you do not currently have your own account, contact Jason for access.  
--Switch to the MYR backend directory with `cd /home/app/MYR-backend/`
--Pull the updates from the repo with `sudo git pull`.  
+-Switch to the MYR backend directory with `cd /home/app/MYR-backend/`  
+-Switch users to the deployment user with `su app`.  
+--*For security logging reasons, never login directly with this account.*  
+-Pull the updates from the repo with `git pull`.  
 --This will require a github username and password with access to the repo due to it being a private repo. Enter your own github login information here.  
 -Restart the backend with the below directions.
 
