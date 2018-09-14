@@ -1,0 +1,1 @@
+All MYR notifications are sent via PM2 to Slack in the channel #myr-backend. The process is running under the user app via PM2. [Here](https://www.npmjs.com/package/pm2-slack) is the documentation on how to adjust what is sent to Slack.
