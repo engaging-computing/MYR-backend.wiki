@@ -1,7 +1,7 @@
 ### Welcome
 - [Home](https://github.com/jasondkiesling/myr-backend/wiki)
 
-### For the Dev Team
+### For Developers
 
 **General**
 * [New Developer Guide](https://github.com/jasondkiesling/MYR-backend/wiki/New-Developer-Guide)
