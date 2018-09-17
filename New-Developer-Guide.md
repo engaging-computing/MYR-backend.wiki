@@ -14,6 +14,7 @@ MYR is hosted on a virtual machine at UML. Read more information about the serve
 1. If you do not already have NPM, [install NPM](https://www.npmjs.com/get-npm).  
 1. Run `npm install` within the MYR backend to install the dependencies.  
 1. Add the config file to /config/config.js. Contact Jason for that file.
-1. *Coming soon*  Import the default database.  
-1. Run `npm start` to start the server or `npm run dev` (this one restarts the server whenever you save a file). Then navigate to http://localhost:1337.
+1. *Coming soon*  Import the default database.    
+1. Create a new branch by running `git branch [new-branch-name]` The branch name should reflect your current project. New branches are created for each new project and then deleted after the pull request is approved.  
+1. Run `npm start` to start the server or `npm run dev` (this one restarts the server whenever you save a file). Then navigate to http://localhost:1337. Use ctrl + c to stop the server.  
 1. Start developing!
