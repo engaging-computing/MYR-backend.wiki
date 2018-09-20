@@ -5,6 +5,7 @@
 
 **General**
 * [New Developer Guide](https://github.com/jasondkiesling/MYR-backend/wiki/New-Developer-Guide)
+* [Testing](https://github.com/jasondkiesling/MYR-backend/wiki/Testing)
 
 **Server Information**
 * [Server Details](https://github.com/jasondkiesling/MYR-backend/wiki/Server-Details)  
