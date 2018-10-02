@@ -30,5 +30,5 @@ Parts of MYR are currently being hosted on a virtual machine in the UMass Lowell
 -Connect to the server using the above directions.  
 -Run the command `pm2 ls`. This will list all processes running via the process manager.  
 --There should only be a process called 'npm' and another called "pm2-slack".  
----If there is more than these processes, stop what you are doing.
+---If there is more than these processes, stop what you are doing.  
 -Run the command `pm2 restart npm` to restart the backend.  
