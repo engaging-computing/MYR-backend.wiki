@@ -33,10 +33,10 @@ Adding a new user
 > as X509 Intermediates/root only, Base64 encoded: [LINK]  
 > as X509 Intermediates/root only Reverse, Base64 encoded: [LINK]  
 
--Download the files from the first two links ('X509 Certificate only, Base64 encoded' and 'X509 Intermediates/root only, Base64 encoded').
--Using your method of choice (text editor or cat), combine the two files.
+-Download the files from the first two links ('X509 Certificate only, Base64 encoded' and 'X509 Intermediates/root only, Base64 encoded').  
+-Using your method of choice (text editor or cat), combine the two files.  
 --It should be the X509 Certificate only, Base64 encoded followed by the X509 Intermediates/root only, Base64 encoded certificate in one file called 'bundle.crt'. Each certificate must begin on a newline. Cat may not automatically add this line.  
--Use SCP to transfer the file from your local machine to the VM by running `scp [/path/to/bundle.crt] [USERNAME]@10.91.77.39:/home/[USERNAME]`.  
+-Use SCP to transfer the file from your local machine to the VM by running `scp [/path/to/bundle.crt [USERNAME]@10.91.77.39:/home/[USERNAME]`.  
 -SSH into the server.  
 -Move the file 'bundle.crt' to '/etc/ssl' using `sudo mv bundle.crt /etc/ssl`.  
 -Check NGINX by running `sudo nginx -t -c /etc/nginx/nginx.conf`.  
