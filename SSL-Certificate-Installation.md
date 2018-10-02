@@ -1,4 +1,4 @@
-## Adding a new user  
+Adding a new user  
 -Connect to the [UML VPN](https://www.uml.edu/IT/Services/Get-connected/Remote-Access/) or be connected to the on-campus network.  
 --Note: The student wireless is not on-campus. Only the VPN and certain wired connections can connect to the server via SSH.  
 -Copy the file 'cs.uml.edu.key' from '/etc/ssl/' to your home directory by running the command `cp /etc/ssl/cs.uml.edu.key /home/[USERNAME]/`.  
