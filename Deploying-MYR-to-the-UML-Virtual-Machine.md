@@ -17,7 +17,14 @@ Parts of MYR are currently being hosted on a virtual machine in the UMass Lowell
 -Build MYR and move it to the express router with `yarn prod`.  
 -Restart the backend with the below directions.
 
-## MYR Backend Updates:  
+## Updating the MYR Admin Portal:    
+-Connect to the server using the above directions.  
+-Switch to the MYR directory with `cd /home/app/myr-admin/`  
+-Pull the updates from the repo with `git pull`.  
+-Build MYR and move it to the express router with `yarn prod`.  
+-Restart the backend with the below directions.
+
+## Updating the MYR Backend:  
 -Connect to the server using the above directions.  
 -Switch to the MYR backend directory with `cd /home/app/MYR-backend/`  
 -Pull the updates from the repo with `git pull`.  
