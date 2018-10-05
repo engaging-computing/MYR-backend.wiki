@@ -10,6 +10,9 @@ MYR is hosted on a virtual machine at UML. Read more information about the serve
 1. Clone the repo. Run `git clone https://github.com/jasondkiesling/myr-backend.git.  
 1. Install MongoDB using the directions [from Mongo](https://docs.mongodb.com/manual/installation/).  
 1. Create an empty folder called public by running `mkdir public` within the MYR-backend.  
+1. Navigate to the public folder with `cd public`.  
+1. Create an empty folder called myr inside public by running `mkdir myr`.  
+1. Create an empty folder called admin inside public by running `mkdir admin`.  
 1. Navigate to the MYR folder and run `yarn prod` to build MYR and move it to your new folder.  
 1. If you do not already have NPM, [install NPM](https://www.npmjs.com/get-npm).  
 1. Run `npm install` within the MYR backend to install the dependencies.  
