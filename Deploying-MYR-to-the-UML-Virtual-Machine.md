@@ -3,7 +3,8 @@ Parts of MYR are currently being hosted on a virtual machine in the UMass Lowell
 ## Connecting to the Server  
 -Connect to the [UML VPN](https://www.uml.edu/IT/Services/Get-connected/Remote-Access/) or be connected to the on-campus network.  
 --Note: The student wireless is not on-campus. Only the VPN and certain wired connections can connect to the server via SSH.  
--SSH into the MYR server. The IP address is 10.91.77.39.  
+-SSH into the MYR server. The IP address is 10.91.77.39. The hostname is cs-ecg-web-01.  
+--The best way to ssh is to use `ssh [user]@cs-ecg-web-01`.  
 --If you do not currently have your own account, contact Jason for access.  
 -Switch users to the deployment user with `su app`.  
 --*For security reasons, it is impossible login directly with this account.*  
