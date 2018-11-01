@@ -46,3 +46,6 @@
 - `sudo groupadd -g 00408 sshlogin`
 - ` sudo usermod -aG sshlogin [username]` for each user allowed to SSH
 - `sudo systemctl restart sshd`
+
+-Remove the app user from sudo
+--sudo deluser app sudo
