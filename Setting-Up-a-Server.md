@@ -45,4 +45,4 @@
 -Add line "AllowUsers sshlogin"
 - `sudo groupadd -g 00408 sshlogin`
 - ` sudo usermod -aG sshlogin [username]` for each user allowed to SSH
-- `/etc/init.d/sshd restart`
+- `sudo systemctl restart sshd`
