@@ -39,3 +39,10 @@
 --http://pm2.keymetrics.io/docs/usage/quick-start/
 --pm2 start npm --name "MYR-dev-backend" -- run start
 ---Change name to whatever name you want
+
+-Restrict SSH login to only personal accounts
+--`sudo nano /etc/ssh/sshd_config`
+-Add line "AllowUsers sshlogin"
+- `sudo groupadd -g 00408 sshlogin`
+- ` sudo usermod -aG sshlogin [username]` for each user allowed to SSH
+- `/etc/init.d/sshd restart`
