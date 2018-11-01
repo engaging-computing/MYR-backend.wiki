@@ -37,3 +37,5 @@
 
 -Install PM2
 --http://pm2.keymetrics.io/docs/usage/quick-start/
+--pm2 start npm --name "MYR-dev-backend" -- run start
+---Change name to whatever name you want
