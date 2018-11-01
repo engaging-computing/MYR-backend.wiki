@@ -32,3 +32,6 @@
 --Add SSL certs
 --redirect port 80 to 443
 ---Use server config from https://github.com/jasondkiesling/MYR-backend/wiki/NGINX-Config (copy source)
+
+-Install PM2
+--http://pm2.keymetrics.io/docs/usage/quick-start/
