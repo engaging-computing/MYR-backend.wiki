@@ -28,5 +28,6 @@
 -Follow install guides for MYR, the MYR backend, and the MYR admin portal.
 
 -Install nginx
+--https://www.nginx.com/resources/wiki/start/topics/tutorials/install/
 --Add SSL certs
 --redirect port 80 to 443
