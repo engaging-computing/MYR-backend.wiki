@@ -1,3 +1,5 @@
+# Yes. I know formatting is horrible. I don't care right now.
+
 -Get a server with Ubuntu 18.04 LTS
 -Create an account in your name
 --`sudo adduser [username]`
@@ -17,3 +19,11 @@
 
 -Install yarn
 --https://yarnpkg.com/lang/en/docs/install/#debian-stable
+
+-in /home/app
+--`git clone https://github.com/isensedev/MYR`
+--`git clone https://github.com/jasondkiesling/MYR-backend`
+--`git clone https://github.com/jasondkiesling/MYR-admin`
+
+-Follow install guides for MYR, the MYR backend, and the MYR admin portal.
+
