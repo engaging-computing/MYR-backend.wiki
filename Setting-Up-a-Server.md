@@ -42,7 +42,7 @@
 
 -Restrict SSH login to only personal accounts
 --`sudo nano /etc/ssh/sshd_config`
--Add line "AllowUsers sshlogin"
+-Add line "AllowGroups sshlogin"
 - `sudo groupadd -g 00408 sshlogin`
 - ` sudo usermod -aG sshlogin [username]` for each user allowed to SSH
 - `sudo systemctl restart sshd`
