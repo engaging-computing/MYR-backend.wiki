@@ -31,3 +31,4 @@
 --https://www.nginx.com/resources/wiki/start/topics/tutorials/install/
 --Add SSL certs
 --redirect port 80 to 443
+---Use server config from https://github.com/jasondkiesling/MYR-backend/wiki/NGINX-Config (copy source)
