@@ -5,9 +5,8 @@ For security reasons, you cannot SSH directly to the app account. Please use you
 | Name                | Contact Email      | Username       | SSH Access | Sudo Access | Knows 'app' password |
 |---------------------|--------------------|----------------|------------|-------------|----------------------|
 | Jason Kiesling      | jason@learnmyr.org | jasondkiesling | Yes        | Yes         | Yes                  |
-| Chris Berns         | chris@learnmyr.org | cberns         | Yes        | Yes         | Yes                  |
+| Elena Izotova       | elena@learnmyr.org | eizotova       | Yes        | No          | Yes                  |
 | App                 | N/A                | app            | No         | No          | N/A                  |
-| Systems Engineering | helpdesk@uml.edu   | syseng         | Yes        | Yes         | No                   |
 
 ## Adding a new user
 -Connect to the [UML VPN](https://www.uml.edu/IT/Services/Get-connected/Remote-Access/) or be connected to the on-campus network.  
