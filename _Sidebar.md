@@ -10,6 +10,6 @@
 **Server Information**
 * [Server Details](https://github.com/jasondkiesling/MYR-backend/wiki/Server-Details)  
 * [Server Access](https://github.com/jasondkiesling/MYR-backend/wiki/Access-Notes)  
-* [Deploying to the Server](https://github.com/jasondkiesling/MYR-backend/wiki/Deploying-MYR-to-the-UML-Virtual-Machine)  
+* [Deploying to the Server](https://github.com/jasondkiesling/MYR-backend/wiki/Deploying-MYR)  
 * [Server Error Notifications](https://github.com/jasondkiesling/MYR-backend/wiki/Automated-Error-Notifications)  
 * [Updating the SSL Certificate](https://github.com/jasondkiesling/MYR-backend/wiki/SSL-Certificate-Installation)
