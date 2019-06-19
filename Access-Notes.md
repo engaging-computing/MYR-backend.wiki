@@ -5,7 +5,7 @@ For security reasons, you cannot SSH directly to the app account. Please use you
 | Name                | Contact Email      | Username       | SSH Access | Sudo Access | Knows 'app' password |
 |---------------------|--------------------|----------------|------------|-------------|----------------------|
 | Jason Kiesling      | jason@learnmyr.org | jasondkiesling | Yes        | Yes         | Yes                  |
-| Elena Izotova       | elena@learnmyr.org | eizotova       | Yes        | No          | Yes                  |
+| Elena Izotova       | elena@learnmyr.org | eizotova (Dev) | Yes        | No          | Yes                  |
 | App                 | N/A                | app            | No         | No          | N/A                  |
 
 ## Adding a new user
