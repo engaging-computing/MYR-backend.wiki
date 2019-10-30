@@ -31,9 +31,9 @@
            showCoordHelper: <boolean on whether to show grid or not>
         },
         camera: {
-           positon: <either [x, y, z] or a string "x y z">,
-           config: <Not sure what it does>,
-           canFly: <boolean on whether the camera has wings>,
+           positon: <a string "x y z" (since expected in A-Frame)>,
+           config: <0 is normal camera movement, 1 is movement to checkpoints>,
+           canFly: <boolean on whether the camera can move up/down>,
        },
        viewOnly: <boolean determining editability>,
        collection_id: <id of collection that the scene belongs to>
