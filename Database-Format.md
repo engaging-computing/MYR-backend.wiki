@@ -22,7 +22,9 @@
 {
     id: <unique id for the scene>,
     name: <name of the scene>,
-    owner_id: <id of the owner of the scene>,
+    uid: <id of the owner of the scene>,
+    desc: <description of the scene>,
+    code: <code for the scene>,
     settings: {
         map: {
            skyColor: <string of hex color code>,
