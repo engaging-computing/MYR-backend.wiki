@@ -8,3 +8,13 @@
    1. BEFORE EXITING SSH, in a new terminal test that your account can still SSH in.
 1. Create SSH key and add to GitHub.
 1. Clone all 3 repos via SSH.
+1. Add MYR firebase key config file.
+1. Install yarn.
+1. Run `yarn install` or `npm install` for all repos.
+1. Install MongoDB.
+1. Install pm2 `npm install pm2@latest -g`.
+1. In the MYR-backend directory, run `pm2 start npm --name "MYR Beta Server" -- start`.
+1. Install Nginx.
+1. Add Nginx configuration.
+1. Add SSL files.
+1. Restart Nginx and you're done!
