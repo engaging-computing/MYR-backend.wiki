@@ -17,4 +17,6 @@
 1. Install Nginx.
 1. Add Nginx configuration.
 1. Add SSL files.
-1. Restart Nginx and you're done!
+1. Restart Nginx.
+1. Run `pm2 startup` to get command to have pm2 run on boot.
+1. Run `pm2 save` to save config.
