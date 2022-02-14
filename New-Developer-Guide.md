@@ -27,7 +27,7 @@ Steps
 ```  
 Create Following folders inside the repository
 1. Use nvm v12.18.2
-1. If you do not already have NPM, [install NPM](https://www.npmjs.com/get-npm).  
+1. After nvm is install you should able to run command `npm` on CLI.  
 1. Run `npm install` within the MYR backend to install the dependencies. 
 1. Make a copy of .env.example and rename it to `.env`.
 1. Update `.env` to include your OAuth2 key.  
