@@ -26,7 +26,7 @@ Steps
     git remote add upstream https://github.com/engaging-computing/MYR-backend.git
 ```  
 Create Following folders inside the repository
-1. Use nvm v10.13.0
+1. Use nvm v12.18.2
 1. If you do not already have NPM, [install NPM](https://www.npmjs.com/get-npm).  
 1. Run `npm install` within the MYR backend to install the dependencies. 
 1. Make a copy of .env.example and rename it to `.env`.
